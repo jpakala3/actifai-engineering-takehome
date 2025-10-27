@@ -22,3 +22,9 @@ services:
       - '3000:3000'
     volumes:
       - ./:/usr/src/app
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: pass
+      POSTGRES_DATABASE: actifai
